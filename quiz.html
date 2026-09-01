@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KS3 Science Homework Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero quiz-hero">
+    <nav class="nav">
+      <a class="logo" href="index.html">KS3 Science Homework</a>
+      <div class="nav-links">
+        <a href="index.html">Homework</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <img class="school-logo-banner" src="assets/school-logo.png" alt="Queen Elizabeth High School logo">
+      <p class="tag" data-quiz-year-label>Quiz</p>
+      <h1 data-quiz-title>Loading quiz...</h1>
+      <p data-quiz-subtitle></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="quiz-page-panel">
+      <figure class="quiz-organiser-wrap" data-quiz-image-wrap hidden>
+        <img class="quiz-organiser" data-quiz-image alt="">
+        <figcaption>
+          <button class="image-expand-button" type="button" data-open-image>Expand image</button>
+        </figcaption>
+      </figure>
+      <div class="keyword-panel" data-keyword-panel hidden>
+        <h2>Key Vocabulary</h2>
+        <div class="keyword-grid" data-keyword-grid></div>
+      </div>
+      <div class="quiz-card quiz-page-card" data-page-quiz>
+        <div class="quiz-heading">
+          <div>
+            <strong data-card-title>Quiz</strong>
+            <p>Open the resources, then answer 10 questions.</p>
+          </div>
+          <div class="link-pair" data-resource-links></div>
+        </div>
+        <div class="quiz-details">
+          <label class="quiz-name">Class
+            <select data-quiz-class>
+              <option value="">Choose class</option>
+            </select>
+          </label>
+          <label class="quiz-name">Student name
+            <input type="text" data-quiz-name placeholder="Type your name">
+          </label>
+        </div>
+        <button type="button" data-start-quiz>Start quiz</button>
+        <div class="quiz-area" data-quiz-area></div>
+      </div>
+      <p class="empty-results" data-quiz-error hidden>Quiz not found.</p>
+    </section>
+  </main>
+
+  <div class="image-modal" data-image-modal hidden>
+    <div class="image-modal-toolbar">
+      <button type="button" data-zoom-out>Zoom out</button>
+      <button type="button" data-zoom-reset>Reset</button>
+      <button type="button" data-zoom-in>Zoom in</button>
+      <button type="button" data-close-image>Close</button>
+    </div>
+    <div class="image-modal-stage" data-image-stage>
+      <img data-modal-image alt="">
+    </div>
+  </div>
+
+  <script src="remote-results-config.js"></script>
+  <script src="remote-results.js"></script>
+  <script src="script.js"></script>
+  <script src="week7-8.js"></script>
+  <script src="summer.js"></script>
+  <script src="quiz-page.js"></script>
+</body>
+</html>

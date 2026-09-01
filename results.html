@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KS3 Science Homework Results</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero results-hero">
+    <nav class="nav">
+      <a class="logo" href="index.html">KS3 Science Homework</a>
+      <div class="nav-links">
+        <a href="index.html">Homework</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <img class="school-logo-banner" src="assets/school-logo.png" alt="Queen Elizabeth High School logo">
+      <p class="tag">Teacher area</p>
+      <h1>Homework Results</h1>
+      <p>View leaderboard totals and weekly quiz scores by year group and class.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="results-panel" data-results-app hidden>
+      <div class="results-controls">
+        <label>Year group
+          <select data-year-filter>
+            <option value="year7">Year 7</option>
+            <option value="year8">Year 8</option>
+            <option value="year9">Year 9</option>
+          </select>
+        </label>
+        <label>Class
+          <select data-class-filter>
+            <option value="all">All classes</option>
+          </select>
+        </label>
+      </div>
+      <p class="teacher-note" data-remote-status></p>
+
+      <section class="teacher-delete-panel">
+        <div>
+          <p class="tagline">Teacher controls</p>
+          <h2>Remove Results</h2>
+          <p>Remove one student, tick several students, or remove everyone currently shown by the year/class filters.</p>
+        </div>
+        <div class="teacher-delete-grid">
+          <label>Single student
+            <select data-remove-one-student>
+              <option value="">Choose student</option>
+            </select>
+          </label>
+          <button type="button" data-remove-one>Remove One</button>
+          <button type="button" data-remove-selected>Remove Ticked Students</button>
+          <button class="danger" type="button" data-remove-visible>Remove All Shown</button>
+        </div>
+        <p class="teacher-note" data-delete-message></p>
+      </section>
+
+      <div class="results-key" aria-label="Score colour key">
+        <span class="score-cell score-red">0-4</span>
+        <span class="score-cell score-amber">5-7</span>
+        <span class="score-cell score-green">8-10</span>
+      </div>
+
+      <div class="results-table-wrap">
+        <table class="results-table">
+          <thead data-results-head></thead>
+          <tbody data-results-body></tbody>
+        </table>
+      </div>
+      <p class="empty-results" data-empty-results hidden>No scores yet for this filter.</p>
+
+      <section class="summary-panel">
+        <div class="leaderboard-heading">
+          <div>
+            <p class="tagline">Weekly summary</p>
+            <h3>Red, Amber and Green Percentages</h3>
+          </div>
+        </div>
+        <div class="summary-grid" data-summary-grid></div>
+      </section>
+    </section>
+
+    <section class="results-panel access-denied" data-access-denied hidden>
+      <h2>Teacher Password Required</h2>
+      <p>This page is for teachers only.</p>
+      <button type="button" data-unlock-results>Enter password</button>
+    </section>
+  </main>
+
+  <script src="remote-results-config.js"></script>
+  <script src="remote-results.js"></script>
+  <script src="results.js"></script>
+</body>
+</html>
